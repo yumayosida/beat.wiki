@@ -1,2 +1,3 @@
-Welcome to the beat wiki!
-https://github.com/yumayosida/beat.git
+
+
+git clone https://github.com/yumayosida/beat.git
